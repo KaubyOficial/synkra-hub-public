@@ -1,0 +1,40 @@
+# loops/_acoes.yaml — as AÇÕES NOMEADAS do autopilot. A UI e o daemon só executam nomes daqui;
+# nunca existe endpoint que rode texto livre. Placeholders permitidos: ver PLACEHOLDERS em autopilot/registro.py.
+
+# ── IA (claude -p headless, cwd = raiz do workspace, onde vivem os slash commands) ──
+gerar_rascunho:
+  tipo: ia
+  comando: 'claude -p "/rascunho {codigo}" {flags}'
+  cwd: "{workspace}"
+  timeout_min: 30
+
+# ── código (subprocesso) ──
+publicar_artigo:
+  tipo: codigo
+  comando: 'python -c "print(\"publicando {codigo}\")"'
+  cwd: "{workspace}"
+  timeout_min: 5
+
+# ── botões (humano_botao): só rodam quando alguém clica ──
+# `marca: <etapa>_ok` avança o item para a etapa seguinte na próxima leitura da sonda `arquivo`
+aprovar:
+  tipo: humano_botao
+  local: true
+  marca: revisao_ok
+
+# o texto volta para a IA gerar o rascunho de novo
+ajustes:
+  tipo: humano_botao
+  local: true
+  marca: ajustes
+  campos: [fala]
+  depois: gerar_rascunho
+
+feito:
+  tipo: humano_botao
+  local: true
+  marca: fazer_ok
+
+relancar:
+  tipo: humano_botao
+  local: true

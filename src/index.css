@@ -1,0 +1,137 @@
+@import 'tailwindcss';
+
+/* Toggle de tema por classe (.dark no <html>) em vez de só prefers-color-scheme */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Tokens semânticos Synkra. Flipam entre dark/light.
+ * Acento: violeta/indigo (orquestração) · secundário: ciano (sync).
+ */
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #eef0f6;
+  --border: #e2e5ee;
+  --text: #1a1c25;
+  --text-muted: #5a6072;
+  --accent: #6d5efc;
+  --accent-soft: #ece9ff;
+  --cyan: #0bb5c9;
+  --shadow: 0 1px 2px rgb(20 22 35 / 0.06), 0 8px 24px rgb(20 22 35 / 0.06);
+  /* Autopilot (Épico 03): a cor de QUEM está com o item agora. Épico 04 · 04.2: tons medidos com o validador
+     do dataviz (≥ 3:1 sobre a superfície nos dois temas) — docs/autopilot/medicoes/04-cores.md */
+  --ator-codigo: #0369a1;
+  --ator-ia: #9333ea;
+  --ator-humano: #c2410c;
+  --ator-terceiro: #64748b;
+  /* Cor do DONO da etapa (o mapa segue quem é o dono, não o ator): Alex laranja, Sam rosa choque,
+     automático cinza, terceiro verde-azulado. ≥ 3:1 sobre a superfície nos dois temas. */
+  --dono-a: #c2410c;
+  --dono-b: #e6007e;
+  --dono-maquina: #6b7280;
+  --dono-terceiro: #0f766e;
+  --parada: #dc2626;
+}
+
+.dark {
+  --bg: #0c0d14;
+  --surface: #14161f;
+  --surface-2: #1b1e2b;
+  --border: #262a3a;
+  --text: #e7e9f2;
+  --text-muted: #939ab4;
+  --accent: #8b7dff;
+  --accent-soft: #221f3d;
+  --cyan: #36d6e8;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px rgb(0 0 0 / 0.35);
+  --ator-codigo: #0c9ad8;
+  --ator-ia: #a855f7;
+  --ator-humano: #ea580c;
+  --ator-terceiro: #8691a3;
+  --dono-a: #ea580c;
+  --dono-b: #ff2d95;
+  --dono-maquina: #9ca3af;
+  --dono-terceiro: #2dd4bf;
+  --parada: #ef4444;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-cyan: var(--cyan);
+
+  /* Cores de status (semânticas, fixas) */
+  --color-st-active: #22c55e;
+  --color-st-wip: #f59e0b;
+  --color-st-blocked: #ef4444;
+  --color-st-done: #3b82f6;
+  --color-st-idea: #a78bfa;
+  --color-st-needs: #94a3b8;
+  --color-st-paused: #64748b;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius-card: 14px;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Focus ring acessível e consistente (S8.3) */
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Épico 04: nó/ficha com job vivo pulsa (sem animação para quem pediu menos movimento) */
+@keyframes ap-pulsa {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+.ap-pulsa {
+  animation: ap-pulsa 1.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-pulsa { animation: none; }
+}

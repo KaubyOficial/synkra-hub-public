@@ -1,0 +1,30 @@
+# loops/_global.yaml — o que vale para TODOS os loops do autopilot.
+# Validar: python -m autopilot.registro --check
+
+tick_segundos: 60
+
+# limites de concorrência: moram aqui, não no código
+limites:
+  ia_total: 1             # 1 `claude -p` por vez, somando todos os projetos
+  codigo_por_projeto: 1   # 1 subprocesso de código por projeto
+
+# modo de cada projeto: autonomo (o daemon dispara) · observar (só mostra) · pausado (nem sonda)
+modos:
+  artigos: observar
+  tarefas: observar
+
+# caminhos: relativos contam a partir da raiz deste repositório
+raizes:
+  workspace: "."              # onde rodam as ações (e onde ficam .claude/agents)
+  dados: "examples/dados"     # a sonda `arquivo` lê <dados>/<projeto>.json
+  # producao: "/caminho/das/pastas/de/trabalho"   # opcional: onde procurar `.trava` de quem trabalha por fora
+
+# arquivo do item mexido há menos que isto, sem ser pelo autopilot = alguém está fazendo à mão: o daemon não dispara por cima
+fresco_min: 15
+
+# flags do `claude -p`
+claude_flags: "--output-format json --permission-mode auto"
+
+# o que pode aparecer em `agentes:` sem ser um arquivo de .claude/agents/
+motores:
+  - redator

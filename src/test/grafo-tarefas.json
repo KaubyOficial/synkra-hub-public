@@ -1,0 +1,106 @@
+{
+  "projeto": "tarefas",
+  "tipo": "fila",
+  "modo": "autonomo",
+  "slug": "",
+  "nos": [
+    {
+      "id": "fazer",
+      "rotulo": "Fazer a tarefa",
+      "ator": "humano",
+      "agentes": [],
+      "x": 0,
+      "y": 0,
+      "ramo": "",
+      "projeto": "tarefas",
+      "fim": false,
+      "desvio": false,
+      "gate": true,
+      "quem": null,
+      "dono": "person_a",
+      "trocado": false,
+      "pode_auto": false
+    },
+    {
+      "id": "feita",
+      "rotulo": "Feita",
+      "ator": null,
+      "agentes": [],
+      "x": 1,
+      "y": 0,
+      "ramo": "",
+      "projeto": "tarefas",
+      "fim": true,
+      "desvio": false,
+      "gate": false,
+      "quem": null,
+      "dono": "maquina",
+      "trocado": false,
+      "pode_auto": false
+    }
+  ],
+  "arestas": [
+    {
+      "de": "fazer",
+      "para": "feita",
+      "tipo": "principal"
+    }
+  ],
+  "ramos": [],
+  "fichas": [
+    {
+      "projeto": "tarefas",
+      "item": "TAR-002",
+      "no": "fazer",
+      "tipo": "video",
+      "titulo": "Atualizar a lista de contatos",
+      "desde": "2026-01-05T09:00:00+00:00",
+      "rodando": false,
+      "parada": false,
+      "dele": true,
+      "dono": "person_a",
+      "fim": false,
+      "agente": null,
+      "acao": null
+    },
+    {
+      "projeto": "tarefas",
+      "item": "TAR-001",
+      "no": "fazer",
+      "tipo": "video",
+      "titulo": "Renovar o domínio do site",
+      "desde": "2026-01-05T09:00:00+00:00",
+      "rodando": false,
+      "parada": false,
+      "dele": true,
+      "dono": "person_a",
+      "fim": false,
+      "agente": null,
+      "acao": null
+    },
+    {
+      "projeto": "tarefas",
+      "item": "TAR-003",
+      "no": "feita",
+      "tipo": "video",
+      "titulo": "Arquivar o relatório de dezembro",
+      "desde": "2026-01-05T09:00:00+00:00",
+      "rodando": false,
+      "parada": false,
+      "dele": false,
+      "dono": "maquina",
+      "fim": true,
+      "agente": null,
+      "acao": null
+    }
+  ],
+  "avisos": [],
+  "nota": null,
+  "doc_retomada": null,
+  "grade": {
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 0
+  }
+}

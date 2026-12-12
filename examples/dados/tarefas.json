@@ -1,0 +1,7 @@
+{
+  "itens": [
+    { "item": "TAR-001", "codigo": "TAR-001", "titulo": "Renovar o domínio do site", "etapa": "fazer", "desde": "2026-01-05T08:00:00+00:00" },
+    { "item": "TAR-002", "codigo": "TAR-002", "titulo": "Atualizar a lista de contatos", "etapa": "fazer", "desde": "2026-01-04T08:00:00+00:00" },
+    { "item": "TAR-003", "codigo": "TAR-003", "titulo": "Arquivar o relatório de dezembro", "etapa": "feita", "desde": "2026-01-02T08:00:00+00:00" }
+  ]
+}

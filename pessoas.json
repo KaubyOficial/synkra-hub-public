@@ -1,0 +1,7 @@
+{
+  "principal": "person_a",
+  "pessoas": [
+    { "id": "person_a", "nome": "Alex", "apelidos": [] },
+    { "id": "person_b", "nome": "Sam", "apelidos": ["a sócia"] }
+  ]
+}

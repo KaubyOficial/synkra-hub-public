@@ -1,0 +1,33 @@
+# Loop de exemplo: um artigo passa por rascunho (IA), revisão (pessoa A), publicação (código) e conferência (pessoa B).
+tipo: fila
+sonda: arquivo
+
+etapas:
+  - id: rascunho
+    rotulo: "Escrever o rascunho"
+    ator: ia
+    agentes: [redator]
+    acao: gerar_rascunho
+
+  - id: revisao
+    rotulo: "Revisar o rascunho"
+    ator: humano
+    gate:
+      instrucao: "Leia o rascunho do item {codigo} e aprove, ou peça ajustes"
+      botoes: [aprovar, ajustes]
+
+  - id: publicacao
+    rotulo: "Publicar"
+    ator: codigo
+    acao: publicar_artigo
+    quando: [{espera_min: 5}]
+
+  - id: conferencia
+    rotulo: "Conferir no ar"
+    ator: terceiro
+    quem: "a sócia"
+    espera: "a sócia conferir que o artigo está no ar"
+
+  - id: publicado
+    rotulo: "Publicado"
+    fim: true

@@ -1,0 +1,8 @@
+{
+  "itens": [
+    { "item": "ART-001", "codigo": "ART-001", "titulo": "Guia de primeiros passos", "etapa": "rascunho", "desde": "2026-01-05T09:00:00+00:00" },
+    { "item": "ART-002", "codigo": "ART-002", "titulo": "Perguntas frequentes", "etapa": "revisao", "desde": "2026-01-04T14:30:00+00:00" },
+    { "item": "ART-003", "codigo": "ART-003", "titulo": "Notas da versão 2", "etapa": "conferencia", "desde": "2026-01-03T10:00:00+00:00" },
+    { "item": "ART-004", "codigo": "ART-004", "titulo": "Histórico de mudanças", "etapa": "publicado", "desde": "2026-01-02T08:00:00+00:00" }
+  ]
+}

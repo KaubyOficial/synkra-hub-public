@@ -1,0 +1,189 @@
+{
+  "projeto": "artigos",
+  "tipo": "fila",
+  "modo": "autonomo",
+  "slug": "",
+  "nos": [
+    {
+      "id": "rascunho",
+      "rotulo": "Escrever o rascunho",
+      "ator": "ia",
+      "agentes": [
+        "redator"
+      ],
+      "x": 0,
+      "y": 0,
+      "ramo": "",
+      "projeto": "artigos",
+      "fim": false,
+      "desvio": false,
+      "gate": false,
+      "quem": null,
+      "dono": "maquina",
+      "trocado": false,
+      "pode_auto": true
+    },
+    {
+      "id": "revisao",
+      "rotulo": "Revisar o rascunho",
+      "ator": "humano",
+      "agentes": [],
+      "x": 1,
+      "y": 0,
+      "ramo": "",
+      "projeto": "artigos",
+      "fim": false,
+      "desvio": false,
+      "gate": true,
+      "quem": null,
+      "dono": "person_a",
+      "trocado": false,
+      "pode_auto": false
+    },
+    {
+      "id": "publicacao",
+      "rotulo": "Publicar",
+      "ator": "codigo",
+      "agentes": [],
+      "x": 2,
+      "y": 0,
+      "ramo": "",
+      "projeto": "artigos",
+      "fim": false,
+      "desvio": false,
+      "gate": false,
+      "quem": null,
+      "dono": "maquina",
+      "trocado": false,
+      "pode_auto": true
+    },
+    {
+      "id": "conferencia",
+      "rotulo": "Conferir no ar",
+      "ator": "terceiro",
+      "agentes": [],
+      "x": 3,
+      "y": 0,
+      "ramo": "",
+      "projeto": "artigos",
+      "fim": false,
+      "desvio": false,
+      "gate": false,
+      "quem": "a sócia",
+      "dono": "person_b",
+      "trocado": false,
+      "pode_auto": false
+    },
+    {
+      "id": "publicado",
+      "rotulo": "Publicado",
+      "ator": null,
+      "agentes": [],
+      "x": 4,
+      "y": 0,
+      "ramo": "",
+      "projeto": "artigos",
+      "fim": true,
+      "desvio": false,
+      "gate": false,
+      "quem": null,
+      "dono": "maquina",
+      "trocado": false,
+      "pode_auto": false
+    }
+  ],
+  "arestas": [
+    {
+      "de": "rascunho",
+      "para": "revisao",
+      "tipo": "principal"
+    },
+    {
+      "de": "revisao",
+      "para": "publicacao",
+      "tipo": "principal"
+    },
+    {
+      "de": "publicacao",
+      "para": "conferencia",
+      "tipo": "principal"
+    },
+    {
+      "de": "conferencia",
+      "para": "publicado",
+      "tipo": "principal"
+    }
+  ],
+  "ramos": [],
+  "fichas": [
+    {
+      "projeto": "artigos",
+      "item": "ART-003",
+      "no": "conferencia",
+      "tipo": "video",
+      "titulo": "Notas da versão 2",
+      "desde": "2026-01-05T09:00:00+00:00",
+      "rodando": false,
+      "parada": false,
+      "dele": false,
+      "dono": "person_b",
+      "fim": false,
+      "agente": null,
+      "acao": null
+    },
+    {
+      "projeto": "artigos",
+      "item": "ART-004",
+      "no": "publicado",
+      "tipo": "video",
+      "titulo": "Histórico de mudanças",
+      "desde": "2026-01-05T09:00:00+00:00",
+      "rodando": false,
+      "parada": false,
+      "dele": false,
+      "dono": "maquina",
+      "fim": true,
+      "agente": null,
+      "acao": null
+    },
+    {
+      "projeto": "artigos",
+      "item": "ART-001",
+      "no": "rascunho",
+      "tipo": "video",
+      "titulo": "Guia de primeiros passos",
+      "desde": "2026-01-05T09:00:00+00:00",
+      "rodando": false,
+      "parada": false,
+      "dele": false,
+      "dono": "maquina",
+      "fim": false,
+      "agente": null,
+      "acao": null
+    },
+    {
+      "projeto": "artigos",
+      "item": "ART-002",
+      "no": "revisao",
+      "tipo": "video",
+      "titulo": "Perguntas frequentes",
+      "desde": "2026-01-05T09:00:00+00:00",
+      "rodando": false,
+      "parada": false,
+      "dele": true,
+      "dono": "person_a",
+      "fim": false,
+      "agente": null,
+      "acao": null
+    }
+  ],
+  "avisos": [],
+  "nota": null,
+  "doc_retomada": null,
+  "grade": {
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 0
+  }
+}

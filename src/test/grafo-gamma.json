@@ -1,0 +1,530 @@
+{
+  "projeto": "gamma",
+  "tipo": "fila",
+  "modo": "observar",
+  "slug": "gamma",
+  "nos": [
+    {
+      "id": "roteiro.fila",
+      "rotulo": "Na fila do roteiro",
+      "ator": "ia",
+      "agentes": [
+        "agent-research"
+      ],
+      "x": 0,
+      "y": -1,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": true,
+      "gate": false
+    },
+    {
+      "id": "roteiro.material",
+      "rotulo": "Material reprovado: decidir",
+      "ator": "humano",
+      "agentes": [],
+      "x": 1,
+      "y": -1,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": true,
+      "gate": true
+    },
+    {
+      "id": "roteiro.verdade",
+      "rotulo": "Conferência de verdade: decidir",
+      "ator": "humano",
+      "agentes": [],
+      "x": 4,
+      "y": -1,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": true,
+      "gate": true
+    },
+    {
+      "id": "montagem.parada",
+      "rotulo": "Montagem parada",
+      "ator": "humano",
+      "agentes": [],
+      "x": 9,
+      "y": -1,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": true,
+      "gate": true
+    },
+    {
+      "id": "titulo",
+      "rotulo": "Falta título",
+      "ator": "humano",
+      "agentes": [],
+      "x": 0,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": true
+    },
+    {
+      "id": "roteiro.pesquisa",
+      "rotulo": "Pesquisa (dossiê)",
+      "ator": "ia",
+      "agentes": [
+        "agent-research"
+      ],
+      "x": 1,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "roteiro.outline",
+      "rotulo": "Outline + revisão",
+      "ator": "ia",
+      "agentes": [
+        "escritor-gamma",
+        "agent-reviewer"
+      ],
+      "x": 2,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "roteiro.aprovar",
+      "rotulo": "Aprovar o outline",
+      "ator": "humano",
+      "agentes": [],
+      "x": 3,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": true
+    },
+    {
+      "id": "roteiro.escrita",
+      "rotulo": "Escrita + gate + Doc",
+      "ator": "ia",
+      "agentes": [
+        "escritor-gamma"
+      ],
+      "x": 4,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "roteiro.otimizar",
+      "rotulo": "Otimizar a escrita final",
+      "ator": "humano",
+      "agentes": [],
+      "x": 5,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": true
+    },
+    {
+      "id": "narracao",
+      "rotulo": "Narração",
+      "ator": "codigo",
+      "agentes": [
+        "motor-a"
+      ],
+      "x": 6,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "postagem",
+      "rotulo": "Postagem (títulos, SEO, Doc de fontes)",
+      "ator": "codigo",
+      "agentes": [
+        "motor-c",
+        "agent-title",
+        "agent-title-b",
+        "agent-seo-b"
+      ],
+      "x": 7,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "montagem.lancar",
+      "rotulo": "Lançar a montagem",
+      "ator": "humano",
+      "agentes": [],
+      "x": 8,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": true
+    },
+    {
+      "id": "montagem.rodando",
+      "rotulo": "Montagem rodando",
+      "ator": "ia",
+      "agentes": [
+        "painel-director"
+      ],
+      "x": 9,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "montagem.revisar",
+      "rotulo": "Revisar + exportar o MP4",
+      "ator": "humano",
+      "agentes": [],
+      "x": 10,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": true
+    },
+    {
+      "id": "publicar",
+      "rotulo": "Subir no YouTube",
+      "ator": "humano",
+      "agentes": [],
+      "x": 11,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": false,
+      "desvio": false,
+      "gate": true
+    },
+    {
+      "id": "concluido",
+      "rotulo": "No ar",
+      "ator": null,
+      "agentes": [],
+      "x": 12,
+      "y": 0,
+      "ramo": "",
+      "projeto": "gamma",
+      "fim": true,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "comunidade.lote",
+      "rotulo": "Gerar o próximo lote",
+      "ator": "ia",
+      "agentes": [
+        "agent-writer",
+        "agent-search",
+        "agent-pick"
+      ],
+      "x": 6,
+      "y": 1,
+      "ramo": "comunidade",
+      "projeto": "gamma-comunidade",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "comunidade.gate",
+      "rotulo": "SIM / NÃO no post",
+      "ator": "humano",
+      "agentes": [],
+      "x": 7,
+      "y": 1,
+      "ramo": "comunidade",
+      "projeto": "gamma-comunidade",
+      "fim": false,
+      "desvio": false,
+      "gate": true
+    },
+    {
+      "id": "comunidade.pos_gate",
+      "rotulo": "Agendar (pós-gate)",
+      "ator": "codigo",
+      "agentes": [
+        "motor-b"
+      ],
+      "x": 8,
+      "y": 1,
+      "ramo": "comunidade",
+      "projeto": "gamma-comunidade",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "comunidade.agendado",
+      "rotulo": "Agendado (espera a data)",
+      "ator": "terceiro",
+      "agentes": [],
+      "x": 9,
+      "y": 1,
+      "ramo": "comunidade",
+      "projeto": "gamma-comunidade",
+      "fim": false,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "comunidade.colar",
+      "rotulo": "Colar o post no Studio",
+      "ator": "humano",
+      "agentes": [],
+      "x": 10,
+      "y": 1,
+      "ramo": "comunidade",
+      "projeto": "gamma-comunidade",
+      "fim": false,
+      "desvio": false,
+      "gate": true
+    },
+    {
+      "id": "comunidade.concluido",
+      "rotulo": "Post no ar",
+      "ator": null,
+      "agentes": [],
+      "x": 11,
+      "y": 1,
+      "ramo": "comunidade",
+      "projeto": "gamma-comunidade",
+      "fim": true,
+      "desvio": false,
+      "gate": false
+    },
+    {
+      "id": "comunidade.descartado",
+      "rotulo": "Descartado (NÃO)",
+      "ator": null,
+      "agentes": [],
+      "x": 12,
+      "y": 1,
+      "ramo": "comunidade",
+      "projeto": "gamma-comunidade",
+      "fim": true,
+      "desvio": false,
+      "gate": false
+    }
+  ],
+  "arestas": [
+    {
+      "de": "publicar",
+      "para": "comunidade.lote",
+      "tipo": "ramo"
+    },
+    {
+      "de": "titulo",
+      "para": "roteiro.pesquisa",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.pesquisa",
+      "para": "roteiro.outline",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.pesquisa",
+      "para": "roteiro.material",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.outline",
+      "para": "roteiro.aprovar",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.aprovar",
+      "para": "roteiro.escrita",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.aprovar",
+      "para": "roteiro.outline",
+      "tipo": "retorno"
+    },
+    {
+      "de": "roteiro.escrita",
+      "para": "roteiro.otimizar",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.escrita",
+      "para": "roteiro.verdade",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.otimizar",
+      "para": "narracao",
+      "tipo": "principal"
+    },
+    {
+      "de": "narracao",
+      "para": "postagem",
+      "tipo": "principal"
+    },
+    {
+      "de": "postagem",
+      "para": "montagem.lancar",
+      "tipo": "principal"
+    },
+    {
+      "de": "montagem.lancar",
+      "para": "montagem.rodando",
+      "tipo": "principal"
+    },
+    {
+      "de": "montagem.rodando",
+      "para": "montagem.revisar",
+      "tipo": "principal"
+    },
+    {
+      "de": "montagem.rodando",
+      "para": "montagem.parada",
+      "tipo": "principal"
+    },
+    {
+      "de": "montagem.revisar",
+      "para": "publicar",
+      "tipo": "principal"
+    },
+    {
+      "de": "publicar",
+      "para": "concluido",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.fila",
+      "para": "roteiro.pesquisa",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.material",
+      "para": "roteiro.outline",
+      "tipo": "principal"
+    },
+    {
+      "de": "roteiro.material",
+      "para": "roteiro.pesquisa",
+      "tipo": "retorno"
+    },
+    {
+      "de": "roteiro.verdade",
+      "para": "roteiro.escrita",
+      "tipo": "retorno"
+    },
+    {
+      "de": "montagem.parada",
+      "para": "montagem.rodando",
+      "tipo": "retorno"
+    },
+    {
+      "de": "comunidade.lote",
+      "para": "comunidade.gate",
+      "tipo": "principal"
+    },
+    {
+      "de": "comunidade.gate",
+      "para": "comunidade.pos_gate",
+      "tipo": "principal"
+    },
+    {
+      "de": "comunidade.gate",
+      "para": "comunidade.descartado",
+      "tipo": "principal"
+    },
+    {
+      "de": "comunidade.pos_gate",
+      "para": "comunidade.agendado",
+      "tipo": "principal"
+    },
+    {
+      "de": "comunidade.agendado",
+      "para": "comunidade.colar",
+      "tipo": "principal"
+    },
+    {
+      "de": "comunidade.colar",
+      "para": "comunidade.concluido",
+      "tipo": "principal"
+    },
+    {
+      "de": "publicar",
+      "para": "titulo",
+      "tipo": "retorno"
+    },
+    {
+      "de": "comunidade.colar",
+      "para": "comunidade.lote",
+      "tipo": "retorno"
+    }
+  ],
+  "ramos": [
+    {
+      "id": "comunidade",
+      "rotulo": "Comunidade",
+      "projeto": "gamma-comunidade",
+      "modo": "observar",
+      "ancora": "publicar",
+      "y": 1,
+      "inativo": null
+    }
+  ],
+  "fichas": [
+    {
+      "projeto": "gamma",
+      "item": "H.L40",
+      "no": "titulo",
+      "tipo": "video",
+      "titulo": "",
+      "desde": "2026-10-30T10:00:00",
+      "rodando": false,
+      "parada": false,
+      "dele": true,
+      "fim": false,
+      "agente": null,
+      "acao": null
+    }
+  ],
+  "avisos": [],
+  "grade": {
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": -1,
+    "y_max": 1
+  }
+}

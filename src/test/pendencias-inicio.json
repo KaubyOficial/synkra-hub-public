@@ -1,0 +1,98 @@
+{
+  "arquivo": "PENDENCIAS.md",
+  "mtime": 1793750400.0,
+  "secoes": [
+    {
+      "grupo": "Pendências — exemplo",
+      "nivel": 2,
+      "prioridade": "🔥",
+      "numero": "",
+      "titulo": "Se você só fizer 1 coisa esta semana",
+      "projeto": null,
+      "itens": [
+        "Conferir a validade do certificado — 2 min — O prazo já venceu em 01/09",
+        "Responder a revisora — 5 min — Sem isso o ART-002 não avança"
+      ],
+      "resumo": "",
+      "linhas": [
+        [
+          "1",
+          "Conferir a validade do certificado",
+          "2 min",
+          "O prazo já venceu em 01/09"
+        ],
+        [
+          "2",
+          "Responder a revisora",
+          "5 min",
+          "Sem isso o ART-002 não avança"
+        ]
+      ]
+    },
+    {
+      "grupo": "Pendências — exemplo",
+      "nivel": 2,
+      "prioridade": "🗓️",
+      "numero": "",
+      "titulo": "Datas que não são negociáveis",
+      "projeto": null,
+      "itens": [],
+      "resumo": "",
+      "linhas": [
+        [
+          "🔴 01/09/2026 — VENCIDA",
+          "Emitir as faturas do mês",
+          "demo-faturas"
+        ],
+        [
+          "🟠 20/11",
+          "Renovar o domínio do site",
+          "demo-site"
+        ],
+        [
+          "🟡 15/12/2026",
+          "Fechar a janela de testes",
+          "demo-fin"
+        ]
+      ]
+    },
+    {
+      "grupo": "SEÇÃO A — Projetos com doc próprio",
+      "nivel": 2,
+      "prioridade": "🥇",
+      "numero": "1",
+      "titulo": "Artigos — `docs/artigos.md`",
+      "projeto": "demo-artigos",
+      "itens": [
+        "Revisar o rascunho do ART-002",
+        "Conferir o ART-003 no ar"
+      ],
+      "resumo": ""
+    },
+    {
+      "grupo": "SEÇÃO A — Projetos com doc próprio",
+      "nivel": 2,
+      "prioridade": "🥈",
+      "numero": "2",
+      "titulo": "Site — `docs/site.md`",
+      "projeto": "demo-site",
+      "itens": [
+        "Trocar a imagem da página inicial",
+        "Escolher o plano de hospedagem"
+      ],
+      "resumo": ""
+    }
+  ],
+  "por_projeto": {
+    "demo-artigos": {
+      "secoes": 1,
+      "itens": 2,
+      "fonte": "docs/artigos.md"
+    },
+    "demo-site": {
+      "secoes": 1,
+      "itens": 2,
+      "fonte": "docs/site.md"
+    }
+  }
+}

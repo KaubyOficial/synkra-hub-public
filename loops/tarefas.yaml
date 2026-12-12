@@ -1,0 +1,15 @@
+# Loop de exemplo: uma tarefa simples, só com um gate humano.
+tipo: fila
+sonda: arquivo
+
+etapas:
+  - id: fazer
+    rotulo: "Fazer a tarefa"
+    ator: humano
+    gate:
+      instrucao: "Faça a tarefa {codigo} e marque como feita"
+      botoes: [feito]
+
+  - id: feita
+    rotulo: "Feita"
+    fim: true
